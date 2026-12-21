@@ -1,8 +1,11 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application' version '8.6.1'
+}
 
 android {
     namespace 'de.alex.firehome'
     compileSdk 35
+
     defaultConfig {
         applicationId 'de.alex.firehome'
         minSdk 22
